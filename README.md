@@ -1,24 +1,56 @@
-# Clipboard-landing-page-BR reponsive challange
-## Welcome! 👋
-## Another Frontend Mentor challenge completed, and translated into Brazilian Portugues.🔥
-## you can download and make the change you want to make the layout closer to the challenge.✔️
-![image](https://user-images.githubusercontent.com/94203956/192804568-ffcd4490-9f3f-4a25-8303-648749c9cb5a.png)
-![image](https://user-images.githubusercontent.com/94203956/192804668-fa10d80a-501e-4403-99af-5280e5344987.png)
-![image](https://user-images.githubusercontent.com/94203956/192804783-1d6426d2-e0cf-40b9-8b90-69a58b4ae7fa.png)
-![image](https://user-images.githubusercontent.com/94203956/192804910-a58521c6-401b-4ced-b99d-b9c1f7908219.png)
-![image](https://user-images.githubusercontent.com/94203956/192804984-aa65d172-70c9-4216-b8ba-6faf8fb12951.png)
-![image](https://user-images.githubusercontent.com/94203956/192805075-d112b4ea-376f-4148-bb6b-9739f5265cb6.png)
-![image](https://user-images.githubusercontent.com/94203956/192805195-3a63b446-312e-4859-aac7-97aa7d0caeac.png)
-![image](https://user-images.githubusercontent.com/94203956/192805331-6a623a47-1a0d-4cd0-a0d2-6bc4253a13b6.png)
-![image](https://user-images.githubusercontent.com/94203956/192805588-b9d46b0c-48c1-4814-bd80-94f34ccd25c8.png)
-![image](https://user-images.githubusercontent.com/94203956/192805660-484e2821-9a3e-4e51-a65c-d2ae1eb9e281.png)📱
+<h1 align="center">Clipboard Landing Page — PT-BR</h1>
 
-![image](https://user-images.githubusercontent.com/94203956/192807560-f7b899dd-45dc-4a24-94b0-d4c78bec1abe.png)
-![image](https://user-images.githubusercontent.com/94203956/192807691-ad9ca5f5-3951-4e69-9f31-70ecd53db8a2.png)
-![image](https://user-images.githubusercontent.com/94203956/192807814-c54513d4-76b7-42f8-afcd-dad15b5f9c25.png)
-![image](https://user-images.githubusercontent.com/94203956/192807904-13f93b49-3182-43e8-a67c-f445f5894d9f.png)
-![image](https://user-images.githubusercontent.com/94203956/192807984-0eca5c60-662f-4bd1-950a-14a526431f69.png)🖥️
+<p align="center"><strong>A Clipboard product page presenting search, sync and device features.</strong></p>
 
-## ⚠️ Note: The words "ios", "mac", "snippets", "icloud", "app", "store", were not translated because it would be strange. And the content of the images were not translated, as they are layout images.
-## for more challenges go to https://www.frontendmentor.io/home
-## And soon there will be more challenges completed in Brazilian Portuguese.💪
+<p align="center">
+  <a href="https://gustavovitors.github.io/Clipboard-landing-page/">Live Demo</a> ·
+  <a href="https://github.com/GustavoVitorS/Clipboard-landing-page">Source Code</a> ·
+  <a href="https://www.frontendmentor.io/challenges/clipboard-landing-page-5cc9bccd6c4c91111378ecb9">Frontend Mentor Challenge</a>
+</p>
+
+[![Clipboard Landing Page in Brazilian Portuguese on desktop and mobile](docs/clipboard-landing-page-showcase.png)](https://gustavovitors.github.io/Clipboard-landing-page/)
+
+## Overview
+
+The page explains how Clipboard organizes snippets across devices. Desktop and mobile product images accompany the feature descriptions.
+
+## Features
+
+- Scroll from the computer mockup to the multi-device illustration and workflow tools.
+- Compare the platform download prompts at the beginning and end of the page.
+
+## Built With
+
+**HTML** · **CSS** · **SCSS**
+
+## Live Demo
+
+[Open the live project](https://gustavovitors.github.io/Clipboard-landing-page/) · [View the source on GitHub](https://github.com/GustavoVitorS/Clipboard-landing-page)
+
+## Project Structure
+
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Page markup in Brazilian Portuguese |
+| `dist/style.css` | Stylesheet loaded by the page |
+| `sass/style.scss` | Sass entry point |
+| `images/` | Visual assets |
+| `docs/clipboard-landing-page-showcase.png` | Desktop and mobile showcase |
+
+## Run Locally
+
+```bash
+git clone https://github.com/GustavoVitorS/Clipboard-landing-page.git
+cd Clipboard-landing-page
+```
+
+Open `index.html` in a browser. The stylesheet is already compiled.
+
+To change the styling, edit `sass/style.scss` or its imports and compile the result to `dist/style.css` with Sass.
+
+## Credits
+
+- Original design and challenge by [Frontend Mentor](https://www.frontendmentor.io/challenges/clipboard-landing-page-5cc9bccd6c4c91111378ecb9).
+- Implementation and Brazilian Portuguese adaptation by [Gustavo Vitor de Souza](https://github.com/GustavoVitorS).
+
+[Explore the full PT-BR collection](https://github.com/GustavoVitorS/Frontend-mentor-challenges_PT-BR#challenge-25)
